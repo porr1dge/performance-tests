@@ -1,0 +1,17 @@
+import xml.etree.ElementTree as EL
+
+xml_date = """
+<user>
+    <id>1</id>>
+    <first_name>John</first_name>>
+    <last_name>Doe</last_name>
+    <email>john.doe@example.com</email>
+    <address>
+        <street>Main Street 1</street>
+        <city>New York</city>
+        <zip>10001</zip>>
+    </address>
+</user>
+"""
+
+print(EL.fromstring(xml_date).find('first_name').text)

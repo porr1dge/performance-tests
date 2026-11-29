@@ -1,0 +1,14 @@
+{
+  "name": "Илья",
+  "age": 41,
+  "is_student": false,
+  "courses": [
+    "Python",
+    "QA Automation",
+    "API Testing"
+  ],
+  "adress": {
+    "city": "Москва",
+    "zip": "101000"
+  }
+}
